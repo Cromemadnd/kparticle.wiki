@@ -1,1 +1,2 @@
-Welcome to the kparticle wiki!
+# KParticle Wiki
+### **简洁·定制·数学**
